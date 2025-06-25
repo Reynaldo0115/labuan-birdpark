@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery - Labuan Bird Park</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --chinese-violet: #805e73ff;
+      --beaver: #a18276ff;
+      --light-blue: #b8dbd9ff;
+      --ghost-white: #f4f4f9ff;
+      --dark-spring-green: #04724dff;
+      --brown: #8B4513;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .navbar {
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      padding-top: 1.25rem;
+      padding-bottom: 1.25rem;
+    }
+
+    .navbar-brand {
+      font-size: 1.35rem;
+    }
+
+    .navbar-nav .nav-link {
+      font-size: 1.15rem;
+    }
+
+    footer {
+      background-color: var(--brown);
+      color: white;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Labuan Bird Park</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="visitor.html">Visitor Info</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Gallery Section -->
+<section class="pt-5" style="margin-top: 90px; background-color: var(--light-blue);">
+  <div class="container py-5">
+    <h2 class="text-center mb-4">Gallery</h2>
+    <p class="text-center mb-5">Take a look at some moments from Labuan Bird Park</p>
+    <div class="row g-4">
+      <div class="col-md-3"><img src="img/bird1.jpg" alt="Bird 1" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird2.jpg" alt="Bird 2" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird3.jpg" alt="Bird 3" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird4.jpg" alt="Bird 4" class="gallery-img"></div>
+
+      <div class="col-md-3"><img src="img/bird5.jpg" alt="Bird 5" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird6.jpg" alt="Bird 6" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird7.jpg" alt="Bird 7" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird8.jpg" alt="Bird 8" class="gallery-img"></div>
+
+      <div class="col-md-3"><img src="img/bird9.jpg" alt="Bird 9" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird10.jpg" alt="Bird 10" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird11.jpg" alt="Bird 11" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird12.jpg" alt="Bird 12" class="gallery-img"></div>
+
+      <div class="col-md-3"><img src="img/bird13.jpg" alt="Bird 13" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird14.jpg" alt="Bird 14" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird15.jpg" alt="Bird 15" class="gallery-img"></div>
+      <div class="col-md-3"><img src="img/bird16.jpg" alt="Bird 16" class="gallery-img"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 text-center">
+  <p>© 2025 Labuan Bird Park. All Rights Reserved.</p>
+  <p>Contact: info@labuanbirdpark.my | (+60) 87-123456</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
