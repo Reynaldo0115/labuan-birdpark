@@ -29,6 +29,7 @@
       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
       padding-top: 1.25rem;
       padding-bottom: 1.25rem;
+      animation: slideDown 0.7s ease-out;
     }
 
     .navbar-brand {
@@ -37,6 +38,93 @@
 
     .navbar-nav .nav-link {
       font-size: 1.15rem;
+    }
+
+    .visitor-section {
+      margin-top: 90px;
+      background-color: var(--light-blue);
+    }
+
+    .visitor-title,
+    .visitor-subtitle {
+      animation: fadeUp 0.8s ease both;
+    }
+
+    .visitor-subtitle {
+      animation-delay: 0.15s;
+    }
+
+    .info-card {
+      opacity: 0;
+      transform: translateY(22px);
+      animation: revealUp 0.7s ease forwards;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .row .col-md-4:nth-child(1) .info-card {
+      animation-delay: 0.2s;
+    }
+
+    .row .col-md-4:nth-child(2) .info-card {
+      animation-delay: 0.35s;
+    }
+
+    .row .col-md-4:nth-child(3) .info-card {
+      animation-delay: 0.5s;
+    }
+
+    .info-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+    }
+
+    .map-frame {
+      border: 0;
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes revealUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .navbar,
+      .visitor-title,
+      .visitor-subtitle,
+      .info-card {
+        animation: none;
+        transition: none;
+        opacity: 1;
+        transform: none;
+      }
     }
 
     footer {
@@ -51,7 +139,7 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
   <div class="container-fluid">
     <a class="navbar-brand" href="index.html">Labuan Bird Park</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" title="Toggle navigation" aria-label="Toggle navigation menu">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
@@ -67,14 +155,14 @@
 </nav>
 
 <!-- Visitor Info Section -->
-<section class="pt-5" style="margin-top: 90px; background-color: var(--light-blue);">
+<section class="pt-5 visitor-section">
   <div class="container py-5">
-    <h2 class="text-center mb-4">Visitor Information</h2>
-    <p class="text-center mb-5">Plan your visit to Labuan Bird Park</p>
+    <h2 class="text-center mb-4 visitor-title">Visitor Information</h2>
+    <p class="text-center mb-5 visitor-subtitle">Plan your visit to Labuan Bird Park</p>
     <div class="row g-4">
       <!-- Opening Hours -->
       <div class="col-md-4">
-        <div class="card">
+        <div class="card info-card">
           <div class="card-header">Opening Hours</div>
           <div class="card-body">
             <p><strong>Monday:</strong> 2:00 PM - 4:30 PM</p>
@@ -88,7 +176,7 @@
       </div>
       <!-- Ticket Prices -->
       <div class="col-md-4">
-        <div class="card">
+        <div class="card info-card">
           <div class="card-header">Ticket Prices</div>
           <div class="card-body">
             <p><strong>Adults:</strong> RM 3 (MyKad), RM 5 (Non-MyKad)</p>
@@ -99,7 +187,7 @@
       </div>
       <!-- Location -->
       <div class="col-md-4">
-        <div class="card">
+        <div class="card info-card">
           <div class="card-header">Location</div>
           <div class="card-body">
             <p>Labuan, Malaysia</p>
@@ -107,7 +195,8 @@
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.23264712894!2d115.24442977578288!3d5.381461235378511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x32231652104fa23d%3A0xddd5abfdc4d01ba8!2sLabuan%20Bird%20Park!5e0!3m2!1sen!2smy!4v1750857902356!5m2!1sen!2smy" 
               width="100%" 
               height="250" 
-              style="border:0;" 
+              class="map-frame"
+              title="Labuan Bird Park map location"
               allowfullscreen 
               loading="lazy">
             </iframe>
